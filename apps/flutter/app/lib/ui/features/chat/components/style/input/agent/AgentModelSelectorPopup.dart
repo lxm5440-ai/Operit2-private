@@ -779,10 +779,6 @@ class _AgentModelMenuSectionState extends State<AgentModelMenuSection> {
       ),
     );
     if (!mounted) return;
-    widget.onModelChanged(
-      'web:${provider.id}',
-      providerName: provider.displayName,
-    );
     widget.onDismiss();
   }
 
